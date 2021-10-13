@@ -34,3 +34,4 @@ Games
 1. https://core.telegram.org/bots
 1. https://core.telegram.org/bots/api
 1. https://python-telegram-bot.readthedocs.io/en/stable/
+1. https://github.com/python-telegram-bot/python-telegram-bot/tree/master/examples
